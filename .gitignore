@@ -1,0 +1,10 @@
+# Python virtual environments
+backend/.venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Local environment files
+.env
+*.env
